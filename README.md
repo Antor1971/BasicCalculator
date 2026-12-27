@@ -1,0 +1,1 @@
+A simple yet functional calculator application built with Kotlin and Android Studio. Features include basic arithmetic operations, a clean and intuitive user interface, and smooth performance on various Android devices. The app demonstrates fundamental Android development concepts and provides a solid foundation for more complex applications.
